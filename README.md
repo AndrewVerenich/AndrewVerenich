@@ -21,6 +21,15 @@ ingestion, storage, ELT/ETL-трансформации, оркестрация �
 
 ---
 
+## 📚 Knowledge Base
+
+### Engineering Wiki
+Персональная engineering/wiki-база знаний по инженерным практикам, системному мышлению и рабочим заметкам.
+
+🔗 Репозиторий: [Engineering Wiki](https://github.com/AndrewVerenich/engineering-wiki)
+
+---
+
 ## 🎯 Professional Focus
 
 - Backend: Java, Kotlin, Spring Boot, WebFlux
