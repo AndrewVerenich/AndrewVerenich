@@ -1,6 +1,8 @@
 # Andrey Verenich
+
 Java/Kotlin Backend Engineer с фокусом на распределённые системы и микросервисную архитектуру.  
 Развиваю экспертизу в Data Engineering и Fullstack Engineering.
+
 ---
 
 ## 🗂️ Портфолио проекты:
