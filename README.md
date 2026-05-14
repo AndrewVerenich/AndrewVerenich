@@ -1,23 +1,26 @@
 # Andrey Verenich
 Java/Kotlin Backend Engineer с фокусом на распределённые системы и микросервисную архитектуру.  
-Развиваю экспертизу в Data Engineering и веду **два самостоятельных портфолио проекта**: Distributed Backend и Data 
-Pipelines.
-
+Развиваю экспертизу в Data Engineering и Fullstack Engineering.
 ---
 
-## 🗂️ Портфолио:
+## 🗂️ Портфолио проекты:
 
 ### 1) Distributed Backend Platform
-Портфолио проектов по распределённым backend-системам:  
+Портфолио проектов по распределённым **backend-системам**:  
 микросервисы, event-driven подход, CDC, Kafka, reactive stack, отказоустойчивость и observability.
 
 🔗 Репозиторий: [Distributed Backend Platform](https://github.com/AndrewVerenich/distributed-backend-platform)
 
 ### 2) Data Pipelines
-Портфолио data engineering решений:  
+Портфолио **data engineering** решений:  
 ingestion, storage, ELT/ETL-трансформации, оркестрация и визуализация данных.
 
 🔗 Репозиторий: [Data Pipelines](https://github.com/AndrewVerenich/data-pipelines)
+
+### 3) Front-end Sandbox
+Портфолио **front-end** решений для fullstack engineer:  
+
+🔗 Репозиторий: [Front-end Sandbox](https://github.com/AndrewVerenich/front-end-sandbox)
 
 ---
 
