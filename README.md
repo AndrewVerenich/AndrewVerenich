@@ -25,7 +25,7 @@ ingestion, storage, ELT/ETL-трансформации, оркестрация �
 🔗 Репозиторий: [Front-end Sandbox](https://github.com/AndrewVerenich/front-end-sandbox)
 
 ### 4) PayPulse
-**Real-Time Payment Intelligence Platform** — end-to-end демо платёжной платформы.  
+**Real-Time Payment Intelligence Platform** — end-to-end платёжная платформа.  
 В одном репозитории отражены навыки **backend** (saga, ES/CQRS, Kafka, Flink), **data** (ClickHouse, dbt, Airflow, Superset) и **fullstack** (React Ops UI + BFF SSE).
 
 🔗 Репозиторий: [PayPulse](https://github.com/AndrewVerenich/pay-pulse)
