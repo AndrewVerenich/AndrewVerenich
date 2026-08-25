@@ -30,6 +30,11 @@ ingestion, storage, ELT/ETL-трансформации, оркестрация �
 
 🔗 Репозиторий: [PayPulse](https://github.com/AndrewVerenich/pay-pulse)
 
+### 5) System Design Playbook
+Практика в **system design**: архитектурные разборы крупных систем в формате interview — требования, оценка нагрузки, high-level архитектура, модель данных, API, масштабирование, отказоустойчивость и trade-offs.
+
+🔗 Репозиторий: [System Design Playbook](https://github.com/AndrewVerenich/system-design-playbook)
+
 ---
 
 ## 🎯 Professional Focus
