@@ -39,9 +39,11 @@ ingestion, storage, ELT/ETL-трансформации, оркестрация �
 
 ## 🎯 Professional Focus
 
-- Backend: Java, Kotlin, Spring Boot, WebFlux
-- Distributed Systems: Kafka, Debezium CDC, PostgreSQL, Redis
-- Data Engineering: ClickHouse, dbt, Airflow, Spark, Flink, Superset, Grafana
+- Backend: Java, Kotlin, Spring Boot, WebFlux, Spring Cloud Gateway
+- Distributed Systems: Kafka, Debezium CDC, Kafka Streams, saga / ES / CQRS, PostgreSQL, Redis
+- Data Engineering: ClickHouse, dbt, Airflow, Spark, Flink, Iceberg, Trino, Superset, Grafana
+- Fullstack: React, TypeScript, Vite, TanStack Query, Tailwind, BFF / SSE
+- System Design: требования, нагрузка, архитектура, масштабирование, отказоустойчивость, trade-offs
 
 ---
 
