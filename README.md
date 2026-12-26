@@ -19,18 +19,23 @@ ingestion, storage, ELT/ETL-трансформации, оркестрация �
 
 🔗 Репозиторий: [Data Pipelines](https://github.com/AndrewVerenich/data-pipelines)
 
-### 3) Front-end Sandbox
+### 3) Applied AI Systems
+Коллекция решений прикладных бизнес-задач с помощью **AI**:
+
+🔗 Репозиторий: [Applied AI Systems](https://github.com/AndrewVerenich/applied-ai-systems)
+
+### 4) Front-end Sandbox
 Портфолио **front-end** решений для fullstack engineer:  
 
 🔗 Репозиторий: [Front-end Sandbox](https://github.com/AndrewVerenich/front-end-sandbox)
 
-### 4) PayPulse
+### 5) PayPulse
 **Real-Time Payment Intelligence Platform** — end-to-end платёжная платформа.  
 В одном репозитории отражены навыки **backend** (saga, ES/CQRS, Kafka, Flink), **data** (ClickHouse, dbt, Airflow, Superset) и **fullstack** (React Ops UI + BFF SSE).
 
 🔗 Репозиторий: [PayPulse](https://github.com/AndrewVerenich/pay-pulse)
 
-### 5) System Design Playbook
+### 6) System Design Playbook
 Практика в **system design**: архитектурные разборы крупных систем в формате interview — требования, оценка нагрузки, high-level архитектура, модель данных, API, масштабирование, отказоустойчивость и trade-offs.
 
 🔗 Репозиторий: [System Design Playbook](https://github.com/AndrewVerenich/system-design-playbook)
